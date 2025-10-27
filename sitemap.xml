@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Core pages -->
+  <url><loc>https://techwise.co.in/</loc><priority>1.0</priority></url>
+  <url><loc>https://techwise.co.in/about</loc></url>
+  <url><loc>https://techwise.co.in/careers</loc></url>
+  <url><loc>https://techwise.co.in/blogs</loc></url>
+  <url><loc>https://techwise.co.in/contactus</loc></url>
+  <url><loc>https://techwise.co.in/clientlogin</loc></url>
+
+  <!-- Services -->
+  <url><loc>https://techwise.co.in/services/angular</loc></url>
+  <url><loc>https://techwise.co.in/services/phpdevelopment</loc></url>
+  <url><loc>https://techwise.co.in/services/dotnetdevelopment</loc></url>
+  <url><loc>https://techwise.co.in/services/react</loc></url>
+  <url><loc>https://techwise.co.in/services/android</loc></url>
+  <url><loc>https://techwise.co.in/services/iOS</loc></url>
+  <url><loc>https://techwise.co.in/services/hybrid</loc></url>
+  <url><loc>https://techwise.co.in/services/flutter</loc></url>
+  <url><loc>https://techwise.co.in/services/uiux</loc></url>
+  <url><loc>https://techwise.co.in/services/cloud</loc></url>
+  <url><loc>https://techwise.co.in/services/seoservices</loc></url>
+  <url><loc>https://techwise.co.in/services/brandingandmarketing</loc></url>
+
+  <!-- Careers detail pages -->
+  <url><loc>https://techwise.co.in/careers/angular-developer</loc></url>
+  <url><loc>https://techwise.co.in/careers/php-developer</loc></url>
+  <url><loc>https://techwise.co.in/careers/dotnet-developer</loc></url>
+  <url><loc>https://techwise.co.in/careers/android-developer</loc></url>
+</urlset>
