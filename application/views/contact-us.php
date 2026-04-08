@@ -72,8 +72,7 @@
                   </div>
                   <h3 class="contact-title">Call us</h3>
                   <ul class="contact-list">
-                    <li><a href="tel:10095447818">+91 94299 42743</a></li>
-                    <li><a href="tel:10098801810">+91 88661 60522</a></li>
+                    <li><a href="tel:+917016025639">+91 70160 25639</a></li>
                   </ul>
                 </div>
               </div>

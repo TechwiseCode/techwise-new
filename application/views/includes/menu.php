@@ -53,9 +53,7 @@
             <div class="contact-info">
               <div class="contact-item">
                 <span class="subtitle">Phone</span>
-                <a class="contact-link" href="tel:+91 9429942743">+91 94299 42743</a>
-                <br>
-                <a class="contact-link" href="tel:+91 8866160522">+91 88661 60522</a>
+                <a class="contact-link" href="tel:+917016025639">+91 70160 25639</a>
               </div>
               <div class="contact-item">
                 <span class="subtitle">Email</span>
@@ -111,9 +109,7 @@
             <div class="contact-info">
               <div class="contact-item">
                 <span class="subtitle">Phone</span>
-                <a class="contact-link" href="tel:+91 9429942743">+91 94299 42743</a>
-                <br>
-                <a class="contact-link" href="tel:+91 8866160522">+91 88661 60522</a>
+                <a class="contact-link" href="tel:+917016025639">+91 70160 25639</a>
               </div>
               <div class="contact-item">
                 <span class="subtitle">Email</span>
@@ -348,8 +344,13 @@
                     </ul>
                   </li>
 
-                  <li <?php if($a == 'ESLSolution'){ echo 'class="current-menu-ancestor"'; } ?>>
-                    <a href="<?php echo base_url() ?>ESLSolution">ESL</a>
+                  <li class="has-dropdown <?php if($a == 'ESLSolution') { echo 'current-menu-ancestor'; } ?>"><a href="#">DPL</a>
+                    <ul class="sub-menu">
+                      <li><a href="<?php echo base_url() ?>ESLSolution">Intro</a></li>
+                      <li>
+                        <a href="<?php echo base_url() ?>assets/brochures/Techwise-DPL-B.pdf" download="Techwise-DPL-B-Brochure">Brochure</a>
+                      </li>
+                    </ul>
                   </li>
 
                   <li <?php if($a == 'careers'){ echo 'class="current-menu-ancestor"'; } ?>>

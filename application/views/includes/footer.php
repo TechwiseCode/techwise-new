@@ -80,9 +80,9 @@
                   <div class="footer-contact">
                     <ul>
                       <li>
-                        <a href="tel:+919429942743">
+                        <a href="tel:+917016025639">
                           <span class="icon"><i class="tji-phone-2"></i></span>
-                          <span class="text">+91 94299 42743</span>
+                          <span class="text">+91 70160 25639</span>
                         </a>
                       </li>
                       <li>

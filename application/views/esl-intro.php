@@ -110,13 +110,6 @@
                         <div class="desc"><p>Push price changes and promos to one, many, or all labels in seconds.</p></div>
                       </div>
                     </div>
-                    <div class="service-details-item wow fadeInUp" data-wow-delay=".6s">
-                      <div class="service-number">
-                        <span class="number">05.</span>
-                        <h6 class="title">Monitor & Report</h6>
-                        <div class="desc"><p>Track sync status, battery levels, and change history from one place.</p></div>
-                      </div>
-                    </div>
                   </div>
 
                   <!-- Specs & Sizes -->
