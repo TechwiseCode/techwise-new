@@ -482,11 +482,27 @@
                     <div class="project-content">
                       <span style="background-color: rgba(255, 255, 255, 0.1);color: white;">Built by Techwise</span>
                       <div class="project-text">
-                        <h4 class="title">ESL Solutions</h4>
+                        <h4 class="title">DPL-C Solutions</h4>
                         <p class="description" style="color: white;padding-top: 12px;">
-                          Electronic Shelf Labels (ESL) are smart digital price tags that allow businesses to update product details instantly. Using low-power e-paper displays, ESLs replace paper labels and bring accuracy, efficiency, and eco-friendly pricing to shelves across retail, warehouses, and smart offices.
+                          Digital Paper Labels – Cloud (DPL-C) are smart e-paper displays that let businesses update prices and product details instantly from a central dashboard. Replace paper tags with accurate, eco-friendly labeling across retail, warehouses, hospitals, and exhibitions.
                         </p>
-                        <a class="project-btn" href="https://play.google.com/store/apps/details?id=com.user.sangathapp&pcampaignid=web_share" aria-label="Sangath Google Play">
+                        <a class="project-btn" href="<?= base_url('ESLSolution') ?>" aria-label="DPL-C Digital Paper Labels">
+                          <i class="tji-arrow-right-long"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="project-item tj-arrange-item">
+                    <div class="project-img" style="background-image: linear-gradient(90deg, rgba(11,31,51,0.94) 0%, rgba(11,31,51,0.72) 42%, rgba(11,31,51,0.28) 100%), url('<?= base_url('assets/images/products/wisetags.png') ?>?v=3'); background-size: cover; background-position: right center;"></div>
+                    <div class="project-content">
+                      <span style="background-color: rgba(255, 255, 255, 0.1);color: white;">Built by Techwise</span>
+                      <div class="project-text">
+                        <h4 class="title">WiseTags</h4>
+                        <p class="description wt-card-desc">
+                          WiseTags is an NFC-powered store platform that lets shoppers tap a tag to browse products and save wishlists, while store teams manage catalogs and tags from one simple dashboard—ideal for retail floors and exhibitions.
+                        </p>
+                        <a class="project-btn" href="<?= base_url('wisetags') ?>" aria-label="WiseTags NFC Store Platform">
                           <i class="tji-arrow-right-long"></i>
                         </a>
                       </div>
@@ -498,6 +514,21 @@
           </div>
         </section>
         <!-- end: Project Section -->
+
+        <style>
+          .wt-card-desc {
+            color: #fff;
+            padding-top: 12px;
+            width: 100%;
+            max-width: 34ch;
+            flex: 1 1 100%;
+            margin: 0;
+            overflow-wrap: anywhere;
+          }
+          .project-area .project-item .project-content .title {
+            max-width: 100%;
+          }
+        </style>
 
         <!-- start: Countup Section -->
         <div class="tj-countup-section">

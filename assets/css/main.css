@@ -10280,7 +10280,7 @@ START: Project CSS
 
 .project-area {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 30px;
   position: relative;
 }
@@ -10399,13 +10399,13 @@ START: Project CSS
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
   .project-area .project-item {
     min-height: 450px;
-    grid-column: span 2/span 5;
+    grid-column: auto;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 991px), only screen and (min-width: 576px) and (max-width: 767px), (max-width: 575px) {
   .project-area .project-item {
     min-height: 350px;
-    grid-column: 1/3;
+    grid-column: auto;
   }
 }
 .project-area .project-btn {
@@ -10467,7 +10467,7 @@ START: Project CSS
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
   .project-area {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
   }
 }

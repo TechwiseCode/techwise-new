@@ -207,11 +207,15 @@
                   
                   <li class="has-dropdown <?php if($a == 'ESLSolution') { echo 'current-menu-ancestor'; } ?>"><a href="#">DPL</a>
                     <ul class="sub-menu">
-                      <li><a href="<?php echo base_url() ?>ESLSolution">Intro</a></li>
+                      <li><a href="<?php echo base_url() ?>ESLSolution">DPL-C</a></li>
                       <li>
-                        <a href="<?php echo base_url() ?>assets/brochures/Techwise-DPL-B.pdf" download="Techwise-DPL-B-Brochure">Brochure</a>
+                        <a href="<?php echo base_url() ?>assets/brochures/Techwise-DPL-C.pdf" download="Techwise-DPL-C-Brochure">Brochure</a>
                       </li>
                     </ul>
+                  </li>
+
+                  <li <?php if($a == 'WiseTags'){ echo 'class="current-menu-ancestor"'; } ?>>
+                    <a href="<?php echo base_url() ?>wisetags">WiseTags</a>
                   </li>
 
                   <li <?php if($a == 'careers'){ echo 'class="current-menu-ancestor"'; } ?>>
@@ -346,11 +350,15 @@
 
                   <li class="has-dropdown <?php if($a == 'ESLSolution') { echo 'current-menu-ancestor'; } ?>"><a href="#">DPL</a>
                     <ul class="sub-menu">
-                      <li><a href="<?php echo base_url() ?>ESLSolution">Intro</a></li>
+                      <li><a href="<?php echo base_url() ?>ESLSolution">DPL-C</a></li>
                       <li>
-                        <a href="<?php echo base_url() ?>assets/brochures/Techwise-DPL-B.pdf" download="Techwise-DPL-B-Brochure">Brochure</a>
+                        <a href="<?php echo base_url() ?>assets/brochures/Techwise-DPL-C.pdf" download="Techwise-DPL-C-Brochure">Brochure</a>
                       </li>
                     </ul>
+                  </li>
+
+                  <li <?php if($a == 'WiseTags'){ echo 'class="current-menu-ancestor"'; } ?>>
+                    <a href="<?php echo base_url() ?>wisetags">WiseTags</a>
                   </li>
 
                   <li <?php if($a == 'careers'){ echo 'class="current-menu-ancestor"'; } ?>>
